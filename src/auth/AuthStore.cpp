@@ -143,9 +143,9 @@ public:
     }
 
     void seedDemoUsers() {
-        registerAccount("Asha Rider", "rider@demo.local", "demo123", "rider");
-        registerAccount("Dinesh Driver", "driver@demo.local", "demo123", "driver");
-        registerAccount("Admin", "admin@demo.local", "demo123", "admin");
+        registerAccount("Asha Rider", "rider@rideflow.com", "demo123", "rider");
+        registerAccount("Dinesh Driver", "driver@rideflow.com", "demo123", "driver");
+        registerAccount("Admin", "admin@rideflow.com", "demo123", "admin");
     }
 
     bool registerAccount(const string& name, const string& email, const string& password, const string& role) {

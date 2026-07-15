@@ -418,8 +418,8 @@ class DemoRideBackend {
         addDriver("D5", "Vikram", "CSE_DEPT", "BIKE");
         addDriver("D6", "Dinesh", "VLTC", "SEDAN", ON_TRIP);
 
-        riderByEmail["rider@demo.local"] = new Rider("R1", "Asha Rider");
-        driverByEmail["driver@demo.local"] = driverById["D1"];
+        riderByEmail["rider@rideflow.com"] = new Rider("R1", "Asha Rider");
+        driverByEmail["driver@rideflow.com"] = driverById["D1"];
         nextRiderId = 1;
         nextDriverId = 6;
     }
@@ -1434,7 +1434,7 @@ static string renderLoginPage() {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Uber Ride Platform - Login</title>
+  <title>RideFlow - Login</title>
   <style>
     :root { color-scheme: light; --ink:#15202b; --muted:#64748b; --line:#cbd5e1; --surface:#ffffff; --page:#f3f6fa; --accent:#111827; --blue:#1d4ed8; }
     * { box-sizing: border-box; }
@@ -1457,8 +1457,8 @@ static string renderLoginPage() {
 </head>
 <body>
   <header>
-    <h1>Uber Ride Platform</h1>
-    <div class="status __DEMO_CLASS__">Demo users: rider@demo.local, driver@demo.local, admin@demo.local / demo123</div>
+    <h1>RideFlow</h1>
+    <div class="status __DEMO_CLASS__">Demo Accounts: rider@rideflow.com | driver@rideflow.com | admin@rideflow.com | Password: demo123</div>
   </header>
   <main>
     <section class="panel">
@@ -1474,7 +1474,7 @@ static string renderLoginPage() {
       <section class="panel">
         <h2>Login</h2>
         <label for="loginEmail">Email</label>
-        <input id="loginEmail" value="rider@demo.local">
+        <input id="loginEmail" value="rider@rideflow.com">
         <label for="loginPassword">Password</label>
         <input id="loginPassword" type="password" value="demo123">
         <button onclick="login()">Login</button>
@@ -1578,7 +1578,7 @@ static string renderRolePage(const string& role, const UserAccount& account) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Uber Ride Platform - __TITLE__</title>
+  <title>RideFlow - __TITLE__</title>
   <style>
     :root { color-scheme: light; --ink:#17212f; --muted:#65758b; --line:#cbd5e1; --surface:#ffffff; --page:#f3f6fa; --accent:#111827; --blue:#1d4ed8; --red:#b91c1c; --green:#047857; }
     * { box-sizing: border-box; }
